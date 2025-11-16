@@ -14,7 +14,6 @@ def load_dataset(filename):
             label = row[4]
             dataset.append((features, label))
     return dataset
-
 # Split into training, validation, test sets (70%,15%,15%):
 def split_dataset(dataset):
     train_set = []
